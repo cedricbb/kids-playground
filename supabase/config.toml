@@ -1,0 +1,21 @@
+[api]
+port = 54321
+
+[db]
+port = 54322
+
+[studio]
+port = 54323
+
+[inbucket]
+port = 54324
+
+[auth]
+site_url = "exp://172.16.104.81:8081"
+additional_redirect_urls = [
+  "exp://172.16.104.81:8081",
+  "kids-playground://"
+]
+
+[auth.email]
+enable_confirmations = false

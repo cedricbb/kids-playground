@@ -1,0 +1,53 @@
+{
+  "name": "kids-playground",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "dotenv -e .env -- drizzle-kit migrate",
+    "db:migrate:down": "dotenv -e .env -- tsx db/migrate-down.ts",
+    "db:seed:playgrounds": "dotenv -e .env -- tsx scripts/seed-playgrounds.ts"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~55.0.6",
+    "@expo/vector-icons": "^15.0.2",
+    "@supabase/supabase-js": "^2.100.0",
+    "drizzle-orm": "^0.45.1",
+    "expo": "~55.0.8",
+    "expo-blur": "~55.0.10",
+    "expo-constants": "~55.0.9",
+    "expo-font": "~55.0.4",
+    "expo-image-picker": "~55.0.13",
+    "expo-linear-gradient": "~55.0.9",
+    "expo-linking": "~55.0.8",
+    "expo-location": "~55.1.4",
+    "expo-router": "~55.0.7",
+    "expo-splash-screen": "~55.0.12",
+    "expo-status-bar": "~55.0.4",
+    "lucide-react-native": "^1.6.0",
+    "pg": "^8.20.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-native": "0.83.2",
+    "react-native-map-clustering": "^4.0.0",
+    "react-native-maps": "1.27.2",
+    "react-native-safe-area-context": "~5.6.2",
+    "react-native-screens": "~4.23.0",
+    "react-native-svg": "15.15.3",
+    "react-native-web": "^0.21.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.20.0",
+    "@types/react": "~19.2.2",
+    "dotenv-cli": "^11.0.0",
+    "drizzle-kit": "^0.31.10",
+    "tsx": "^4.21.0",
+    "typescript": "~5.9.2"
+  },
+  "private": true
+}

@@ -1,0 +1,95 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [2.3522, 48.8566] },
+      "properties": {
+        "nom": "Aire de jeux du Champ-de-Mars",
+        "arrondissement": "7e",
+        "adresse": "2 Allée Adrienne Lecouvreur, 75007 Paris"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [2.3387, 48.8738] },
+      "properties": {
+        "nom": "Aire de jeux du Parc Monceau",
+        "arrondissement": "8e",
+        "adresse": "35 Boulevard de Courcelles, 75008 Paris"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [2.3604, 48.8462] },
+      "properties": {
+        "nom": "Aire de jeux du Square des Batignolles",
+        "arrondissement": "15e",
+        "adresse": "Square Saint-Lambert, 75015 Paris"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [2.3814, 48.8630] },
+      "properties": {
+        "nom": "Aire de jeux du Parc des Buttes-Chaumont",
+        "arrondissement": "19e",
+        "adresse": "1 Rue Botzaris, 75019 Paris"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [2.3080, 48.8450] },
+      "properties": {
+        "nom": "Aire de jeux du Parc de Saint-Cloud",
+        "arrondissement": "16e",
+        "adresse": "2 Rue de Versailles, 92210 Saint-Cloud"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [2.3515, 48.8832] },
+      "properties": {
+        "nom": "Aire de jeux du Square de la Villette",
+        "arrondissement": "19e",
+        "adresse": "211 Avenue Jean Jaurès, 75019 Paris"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [2.3716, 48.8484] },
+      "properties": {
+        "nom": "Aire de jeux du Jardin des Plantes",
+        "arrondissement": "5e",
+        "adresse": "57 Rue Cuvier, 75005 Paris"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [2.2936, 48.8710] },
+      "properties": {
+        "nom": "Aire de jeux du Bois de Boulogne",
+        "arrondissement": "16e",
+        "adresse": "Route de la Muette à Neuilly, 75016 Paris"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [2.3993, 48.8355] },
+      "properties": {
+        "nom": "Aire de jeux du Parc Montsouris",
+        "arrondissement": "14e",
+        "adresse": "2 Rue Gazan, 75014 Paris"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [2.3452, 48.8696] },
+      "properties": {
+        "nom": "Aire de jeux du Square du Vert-Galant",
+        "arrondissement": "1er",
+        "adresse": "1 Place du Pont Neuf, 75001 Paris"
+      }
+    }
+  ]
+}
